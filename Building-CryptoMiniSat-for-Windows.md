@@ -12,7 +12,6 @@ Close all command prompts when done and reopen it
 > stack exec -- pacman -Suu
 > stack exec -- pacman -Sy pkg-config
 ```
-
 The documented way to build CryptoMiniSat on Windows is natively with MSVC. GHC uses the MinGW compiler to compile C/C++ sources on Windows by default. To compile CryptoMiniSat with MinGW instead, the hidden CROSS_COMPILE flag needs to be added. CMake and Make provided as MSYS2 packages will be used instead of the Microsoft build platform. Also to link it with this library, CryptoMiniSat needs to be built statically with the IPASIR flag.
 ```
 > cd C:\
@@ -37,3 +36,10 @@ Finally this library can be built depending on CryptoMiniSat:
 
     stack build --extra-lib-dirs=C:\cryptominisat\build\lib --extra-include-dirs=C:\cryptominisat\build\cmsat5-src
 
+When using CryptoMiniSat the libraries libstdc++-6.dll and libgcc_s_seh-1.dll have to be in path. You can confirm this with:
+
+    stack exec -- ldd <your_binary>"
+
+You can find them in:
+
+    C:\Users\<username>\AppData\Local\Programs\stack\x86_64-windows\ghc-8.0.2\mingw\bin
