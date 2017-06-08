@@ -34,5 +34,6 @@ The documented way to build CryptoMiniSat on Windows is natively with MSVC. GHC 
 libcryptominisat5.a  libipasircryptominisat5.a
 ```
 Finally this library can be built depending on CryptoMiniSat:
+
     stack build --extra-lib-dirs=C:\cryptominisat\build\lib --extra-include-dirs=C:\cryptominisat\build\cmsat5-src
 
