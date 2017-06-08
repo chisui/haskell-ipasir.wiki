@@ -38,7 +38,7 @@ Finally this library can be built depending on CryptoMiniSat:
 
 When using CryptoMiniSat the libraries libstdc++-6.dll and libgcc_s_seh-1.dll have to be in path. You can confirm this with:
 
-    stack exec -- ldd <your_binary>"
+    stack exec -- ldd <your_binary>
 
 You can find them in:
 
