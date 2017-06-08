@@ -36,10 +36,10 @@ Finally this library can be built depending on CryptoMiniSat:
 
     stack build --extra-lib-dirs=C:\cryptominisat\build\lib --extra-include-dirs=C:\cryptominisat\build\cmsat5-src
 
-When using this library, libstdc++-6.dll and libgcc_s_seh-1.dll have to be in path. You can confirm this with:
+When deploying your program, libstdc++-6.dll and libgcc_s_seh-1.dll have to be in path. You can confirm this with:
 
     stack exec -- ldd <your_binary>
 
-You can find them in:
+You can find them in this folder, which is in path for the MSYS2 environment:
 
     C:\Users\<username>\AppData\Local\Programs\stack\x86_64-windows\ghc-8.0.2\mingw\bin
