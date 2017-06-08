@@ -1,4 +1,4 @@
-It is recommended to build this library with the [Haskell Tool Stack](https://www.haskellstack.org). It follows how to build [CryptoMiniSat](https://github.com/msoos/cryptominisat) on Windows in the same environment to link it with this library.
+The recommended way to build this library with the [Haskell Tool Stack](https://www.haskellstack.org). It follows how to build [CryptoMiniSat](https://github.com/msoos/cryptominisat) on Windows in the same environment to link it with this library.
 
 For Windows stack comes with an MSYS2 environment (a cygwin fork). MSYS2 provides build tools and libraries in a package system. Commands prefixed with "stack exec -- " are executed in this MSYS2 environment, but MSYS2 is also used for the other stack commands e.g. "stack build". It is recommended to update MSYS2, since stack comes with an old MSYS2 version.
 First check the version of the MSYS2 package manager and proceed [accordingly](https://github.com/msys2/msys2/wiki/MSYS2-installation#iii-updating-packages). For example:
