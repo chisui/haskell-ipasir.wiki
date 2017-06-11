@@ -19,10 +19,6 @@ stack exec -- pacman -Sy make
 stack exec -- pacman -Sy mingw-w64-x86_64-cmake
 stack exec -- git clone https://github.com/msoos/cryptominisat.git
 cd cryptominisat
-REM Prepend cross-compile flag to CMakeLists. Might use an editor instead
-echo add_definitions(-DCROSS_COMPILE) > temp.txt
-type CMakeLists.txt >> temp.txt
-type temp.txt > CMakeLists.txt
 mkdir build
 cd build
 stack exec -- cmake -G "MSYS Makefiles" -DSTATICCOMPILE=ON -DIPASIR=ON ..
