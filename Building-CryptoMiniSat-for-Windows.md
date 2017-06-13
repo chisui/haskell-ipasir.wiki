@@ -15,8 +15,7 @@ stack exec -- pacman -Sy pkg-config
 The documented way to build CryptoMiniSat on Windows is natively with MSVC. GHC uses the MinGW compiler to compile C/C++ sources on Windows by default. To compile CryptoMiniSat with MinGW instead, the hidden CROSS_COMPILE flag needs to be added. CMake and Make provided as MSYS2 packages will be used instead of the Microsoft build platform. Also to link it with this library, CryptoMiniSat needs to be built statically with the IPASIR flag.
 ```batchfile
 cd C:\
-stack exec -- pacman -Sy make
-stack exec -- pacman -Sy mingw-w64-x86_64-cmake
+stack exec -- pacman -Sy make mingw-w64-x86_64-cmake
 stack exec -- git clone https://github.com/msoos/cryptominisat.git
 cd cryptominisat
 mkdir build
