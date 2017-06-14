@@ -23,7 +23,7 @@ cd build
 stack exec -- cmake -G "MSYS Makefiles" -DSTATICCOMPILE=ON -DIPASIR=ON ..
 stack exec -- make libcryptominisat5 ipasircryptominisat5
 cd lib
-stack exec -- mv libcryptominisat5win.a libcryptominisat5.a
+rename libcryptominisat5win.a libcryptominisat5.a
 stack exec -- ls
 libcryptominisat5.a  libipasircryptominisat5.a
 ```
