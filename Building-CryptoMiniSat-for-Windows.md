@@ -10,7 +10,6 @@ REM Close all command prompts when done and reopen it
 stack exec -- pacman -Suu
 REM Close all command prompts when done and reopen it
 stack exec -- pacman -Suu
-stack exec -- pacman -Sy pkg-config
 ```
 The documented way to build CryptoMiniSat on Windows is natively with MSVC, but GHC uses the MinGW compiler to compile C/C++ sources on Windows by default. CMake and Make provided as MSYS2 packages will be used to compile with MinGW instead of the Microsoft build platform. Also to link it with this library, CryptoMiniSat needs to be built statically with the IPASIR flag.
 ```batchfile
