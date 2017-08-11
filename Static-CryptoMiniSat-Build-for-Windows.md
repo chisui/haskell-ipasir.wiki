@@ -19,6 +19,7 @@ stack exec -- git clone https://github.com/msoos/cryptominisat.git
 cd cryptominisat
 mkdir build
 cd build
+REM also consider -DENABLE_PYTHON_INTERFACE=OFF
 stack exec -- cmake -G "MSYS Makefiles" -DSTATICCOMPILE=ON -DIPASIR=ON ..
 stack exec -- make libcryptominisat5 ipasircryptominisat5
 cd lib
